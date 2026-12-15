@@ -11,18 +11,21 @@ class Solution {
             }
             int limitTime = h * 100 + m;
 
-            boolean isSuccess = true; 
+            boolean isSuccess = true;
 
             for (int j = 0; j < timelogs[i].length; j++) {
                 int dayIdx = (startday - 1 + j) % 7;
+
                 if (dayIdx == 5 || dayIdx == 6) {
                     continue;
                 }
+
                 if (timelogs[i][j] > limitTime) {
                     isSuccess = false;
                     break;
                 }
             }
+
             if (isSuccess) {
                 answer++;
             }
