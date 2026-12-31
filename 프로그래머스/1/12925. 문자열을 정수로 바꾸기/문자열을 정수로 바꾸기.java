@@ -4,6 +4,7 @@ class Solution {
         boolean strInt = (1<=s.length()&&s.length()<=5);
         
         if(strInt){
+            
             answer = Integer.parseInt(s);
             System.out.printf("%d", answer);
         }
