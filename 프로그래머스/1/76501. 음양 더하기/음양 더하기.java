@@ -3,11 +3,7 @@ class Solution {
         int answer = 0;
         
         for(int i = 0; i < absolutes.length; i++) {
-            if(signs[i]) {
-                answer += absolutes[i] * 1;
-            } else {
-                answer += absolutes[i] * -1;
-            }
+            answer += absolutes[i] * (signs[i] ? 1 : -1);
         }
         
         return answer;
